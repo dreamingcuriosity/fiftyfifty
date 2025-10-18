@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+setup.py
+fiftyfifty/__init__.py
+fiftyfifty/__main__.py
+fiftyfifty/core.py
+fiftyfifty.egg-info/PKG-INFO
+fiftyfifty.egg-info/SOURCES.txt
+fiftyfifty.egg-info/dependency_links.txt
+fiftyfifty.egg-info/top_level.txt
